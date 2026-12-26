@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MagazzinoDigitale", "src\MagazzinoDigitale\MagazzinoDigitale.csproj", "{4C09E2D7-0C4B-4A76-8D42-9A2C0A2A5D11}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MagazzinoDigitale.Tests", "tests\MagazzinoDigitale.Tests\MagazzinoDigitale.Tests.csproj", "{E8A1C7F4-5B3D-4D89-AE2F-7C2D1A8B6E10}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {4C09E2D7-0C4B-4A76-8D42-9A2C0A2A5D11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {4C09E2D7-0C4B-4A76-8D42-9A2C0A2A5D11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {4C09E2D7-0C4B-4A76-8D42-9A2C0A2A5D11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {4C09E2D7-0C4B-4A76-8D42-9A2C0A2A5D11}.Release|Any CPU.Build.0 = Release|Any CPU
+        {E8A1C7F4-5B3D-4D89-AE2F-7C2D1A8B6E10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {E8A1C7F4-5B3D-4D89-AE2F-7C2D1A8B6E10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {E8A1C7F4-5B3D-4D89-AE2F-7C2D1A8B6E10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {E8A1C7F4-5B3D-4D89-AE2F-7C2D1A8B6E10}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+EndGlobal
