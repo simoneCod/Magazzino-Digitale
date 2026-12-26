@@ -1,5 +1,6 @@
 using MagazzinoDigitale.Models;
 using MagazzinoDigitale.Services;
+using Xunit;
 
 namespace MagazzinoDigitale.Tests;
 
