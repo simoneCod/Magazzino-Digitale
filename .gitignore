@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider
+.idea/
+
+# Runtime data
+magazzino.json
+magazzino.json.tmp
+
+# OS
+.DS_Store
+Thumbs.db
